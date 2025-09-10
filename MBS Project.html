@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forrest Gump's Resume</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Link to external stylesheet -->
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+
+<header>
+    <h1>Forrest Gump's Resume</h1>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <ul>
+        <li><a href="https://www.military.com/history/real-forrest-gump-sammy-l-davis.html" target="_blank">Medal Of Honor Citation</a></li>
+        <li><a href="https://www.bubbagump.com/location/bubba-gump-galveston-tx/" target="_blank">Company Website</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#Experience">Experience</a></li>
+        <li><a href="#Education">Education</a></li>
+    </ul>
+</nav>
+
+<!-- Objective Statement -->
+<section>
+    <h3>Objective</h3>
+    <p>Forrest Gump, former Army Sergeant and well-known war hero, dedicated his life to serving his country and then the nation through his successful business, Bubba Gump Shrimp Co.</p>
+</section>
+
+<hr>
+
+<!-- Experience Section -->
+<section id="experience">
+    <h3>Experience</h3>
+    <p>Retired Sergeant Gump used his skills from various careers, including leadership in the Army, sports, and entrepreneurship, to build a multinational seafood company.</p>
+    <ul>
+        <li><strong>CEO | Bubba Gump Shrimp Co.</strong> (1980 - 2000)</li>
+        <ul>
+            <li>Coordinated distribution of high-quality seafood across thousands of stores nationwide.</li>
+            <li>Represented friend and Army teammate, Bubba, as the company ambassador.</li>
+        </ul>
+        <li><strong>Sergeant | United States Army</strong> (1967 - 1971)</li>
+        <ul>
+            <li>Led troops in battle, earning the Medal of Honor for bravery, the highest military award.</li>
+            <li>Demonstrated exceptional leadership under fire, often taking quick and decisive action.</li>
+        </ul>
+    </ul>
+</section>
+
+<hr>
+
+<!-- Education Section -->
+<section id="education">
+    <h3>Education</h3>
+    <p>Forrest was dedicated to developing his education, excelling in both his high school and college years. He graduated from Greenbow High School and earned a football scholarship to the University of Alabama.</p>
+    <ul>
+        <li><strong>High School Graduate</strong>, Greenbow High School (Class of 1963)</li>
+    </ul>
+</section>
+
+<hr>
+
+<!-- Skills Section -->
+<section id="skills">
+    <h3>Skills</h3>
+    <ul>
+        <li><strong>Leadership</strong>: Proven leadership in the military and in business.</li>
+        <li><strong>Public Speaking</strong>: Represented Bubba Gump Shrimp Co. at events and conferences.</li>
+        <li><strong>Problem-Solving</strong>: Exceptional ability to think quickly and adapt in high-pressure situations.</li>
+        <li><strong>Resilience</strong>: Consistently overcame challenges in both personal and professional life.</li>
+    </ul>
+</section>
+
+<!-- Current Date Display -->
+<div id="date"></div>
+
+<!-- Footer Section -->
+<footer>
+    <p>&copy;Forrest Gump</p>
+</footer>
+
+<!-- JavaScript for Dynamic Date -->
+<script>
+    const currentDate = new Date();
+    document.getElementById('Sept 20 2025').innerHTML = `<p>Current Date: ${currentDate.toDateString()}</p>`;
+</script>
+
+</body>
+</html>
